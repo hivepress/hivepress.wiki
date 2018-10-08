@@ -1,3 +1,8 @@
+## Listing Search
+`[hivepress_listing_search]`
+
+Displays listing search form, doesn't accept any parameters.
+
 ## Listings
 `[hivepress_listings number="" columns="" order="" category=""]`
 
@@ -17,8 +22,3 @@ Displays listing categories, accepts the following parameters:
 * **columns** - the number of grid columns.
 * **order** - display order ("default", "name" or "count").
 * **parent** - optional parent category ID.
-
-## Listing Search
-`[hivepress_listing_search]`
-
-Displays listing search form, doesn't accept any parameters.
