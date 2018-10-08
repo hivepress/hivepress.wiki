@@ -1,0 +1,1 @@
+HivePress settings can be found in WordPress/Settings/HivePress section.
