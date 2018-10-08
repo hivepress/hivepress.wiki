@@ -14,7 +14,7 @@ Displays listings, accepts the following parameters:
 * **category** - optional listing category ID.
 
 ## Listing Categories
-`[hivepress_listing_categories number="" columns="" order="" category=""]`
+`[hivepress_listing_categories number="" columns="" order="" parent=""]`
 
 Displays listing categories, accepts the following parameters:
 
