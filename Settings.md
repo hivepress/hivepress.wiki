@@ -1,1 +1,0 @@
-HivePress settings can be found in WordPress/Settings/HivePress section. Each option is self-descriptive, but if you're not sure what it does or how it works please hover on the "question mark" icon next to the option label for more info.
